@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TrioBraids - Braiding specialists in Irvington, NJ. Expert box braids, knotless braids, cornrows, passion twists & more. 4.9 stars with 92 reviews. Book your appointment today." />
+  <meta name="keywords" content="braiding salon Irvington NJ, box braids, knotless braids, cornrows, passion twists, faux locs, feed-in braids, kids braids, TrioBraids" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="TrioBraids | Expert Braiding Salon - Irvington, NJ" />
+  <meta property="og:description" content="Three pillars of excellence: Skill, Style & Care. Rated 4.9 stars by 92 happy clients. Located at 1252 Springfield Ave, Irvington, NJ." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="theme-color" content="#4E342E" />
+  <link rel="canonical" href="https://triobraids.com/" />
+  <title>TrioBraids | Expert Braiding Salon - Irvington, NJ</title>
+
+  <!-- Google Fonts: Cormorant Garamond + Nunito Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Nunito+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "TrioBraids",
+    "description": "Expert braiding salon specializing in box braids, knotless braids, cornrows, passion twists, faux locs, and more.",
+    "url": "https://triobraids.com",
+    "telephone": "+19292285344",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1252 Springfield Ave",
+      "addressLocality": "Irvington",
+      "addressRegion": "NJ",
+      "postalCode": "07111",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.7218736,
+      "longitude": -74.2299137
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "92",
+      "bestRating": "5"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "closes": "21:00"
+      }
+    ],
+    "priceRange": "$$",
+    "servesCuisine": "Hair Braiding",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Braiding Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Box Braids"}, "price": "145", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Knotless Braids"}, "price": "170", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cornrows"}, "price": "75", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Passion Twists"}, "price": "155", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Faux Locs"}, "price": "180", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Feed-In Braids"}, "price": "90", "priceCurrency": "USD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kids Braids"}, "price": "70", "priceCurrency": "USD"}
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="TrioBraids Home">
+        <span class="logo-trio">Trio</span><span class="logo-braids">Braids</span>
+        <span class="logo-tagline">Skill. Style. Care.</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+19292285344" class="btn btn-primary header-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <img
+        src="images/hero-1.jpg"
+        alt="Beautiful braided hairstyle at TrioBraids salon"
+        class="hero-img"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge fade-in">
+        <span class="stars-inline">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span>4.9 &bull; 92 Reviews</span>
+      </div>
+      <h1 class="hero-title fade-up">
+        Where Every Braid<br />
+        <em>Tells Your Story</em>
+      </h1>
+      <p class="hero-sub fade-up delay-1">
+        Irvington's premier braiding studio — three artisans, one shared commitment to skill, style, and care. From classic box braids to intricate faux locs, your perfect look is our craft.
+      </p>
+      <div class="hero-actions fade-up delay-2">
+        <a href="tel:+19292285344" class="btn btn-primary btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.59a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16z"/></svg>
+          Book Now
+        </a>
+        <a href="#services" class="btn btn-outline btn-lg">View Services</a>
+      </div>
+      <div class="hero-address fade-up delay-3">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        1252 Springfield Ave, Irvington, NJ &nbsp;&bull;&nbsp; Open until 9 PM
+      </div>
+    </div>
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAR ===================== -->
+  <section class="stats-bar" aria-label="Salon highlights">
+    <div class="container stats-inner">
+      <div class="stat-item fade-in">
+        <div class="stat-number">4.9<span class="stat-star">&#9733;</span></div>
+        <div class="stat-label">Average Rating</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item fade-in delay-1">
+        <div class="stat-number">92</div>
+        <div class="stat-label">Verified Reviews</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item fade-in delay-2">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Expert Braiders</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item fade-in delay-3">
+        <div class="stat-number">7+</div>
+        <div class="stat-label">Braid Styles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Our Services</span>
+        <h2 class="section-title">Crafted for Every Crown</h2>
+        <p class="section-sub">Each style is executed with precision by our trio of certified braiding specialists. Prices listed are starting rates — consultations welcome.</p>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card fade-up" style="--delay: 0">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l3 3"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Box Braids</h3>
+            <p>Classic, versatile, and always stunning. Our box braids are sectioned with perfect geometry and sealed with care for long-lasting wear.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$145</span>
+          </div>
+        </article>
+
+        <article class="service-card service-card--featured fade-up" style="--delay: 1">
+          <div class="service-badge-tag">Most Popular</div>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Knotless Braids</h3>
+            <p>The crown jewel of protective styles. Feed-in technique eliminates scalp tension while delivering a flawlessly natural look from root to tip.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$170</span>
+          </div>
+        </article>
+
+        <article class="service-card fade-up" style="--delay: 2">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Cornrows</h3>
+            <p>Neat, clean, and timeless. Whether simple straight-backs or intricate curved designs, our cornrows lay flat and last beautifully.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$75</span>
+          </div>
+        </article>
+
+        <article class="service-card fade-up" style="--delay: 3">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M7 12c0-2.761 2.239-5 5-5s5 2.239 5 5-2.239 5-5 5-5-2.239-5-5z"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Passion Twists</h3>
+            <p>Bohemian texture meets protective elegance. These springy, free-flowing twists are lightweight, low-tension, and full of personality.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$155</span>
+          </div>
+        </article>
+
+        <article class="service-card fade-up" style="--delay: 4">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Faux Locs</h3>
+            <p>The boldest statement in our menu. Handwrapped with rich texture for a stunning loc effect — all the beauty with zero commitment.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$180</span>
+          </div>
+        </article>
+
+        <article class="service-card fade-up" style="--delay: 5">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Feed-In Braids</h3>
+            <p>Seamless extensions blended into natural hair for a gradual, full-bodied finish. Ideal for fuller looks with minimal scalp stress.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$90</span>
+          </div>
+        </article>
+
+        <article class="service-card fade-up" style="--delay: 6">
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="service-content">
+            <h3>Kids Braids</h3>
+            <p>Gentle, fast, and fun for little ones. We specialize in keeping kids comfortable and happy while crafting age-appropriate protective styles.</p>
+          </div>
+          <div class="service-price">
+            <span class="price-from">from</span>
+            <span class="price-amount">$70</span>
+          </div>
+        </article>
+
+      </div>
+      <div class="services-cta fade-up">
+        <p>Not sure which style is right for you?</p>
+        <a href="tel:+19292285344" class="btn btn-primary">Call for a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT / THREE PILLARS ===================== -->
+  <section class="section about-section" id="about">
+    <div class="container about-inner">
+      <div class="about-visual fade-in">
+        <div class="about-img-frame">
+          <img
+            src="images/about-1.jpg"
+            alt="Professional braider at work in TrioBraids salon"
+            loading="lazy"
+            class="about-img"
+          />
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-rating-badge">
+          <div class="rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="rating-number">4.9</div>
+          <div class="rating-count">92 happy clients</div>
+        </div>
+      </div>
+      <div class="about-content fade-up">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">The Trio Behind the Braids</h2>
+        <p class="about-lead">TrioBraids was born from a shared belief: that every client deserves artistry, not assembly-line service. Three master braiders. One unified vision.</p>
+        <p class="about-body">Located in the heart of Irvington, NJ, our studio is a sanctuary where protective styling meets genuine care. We take the time to understand your hair's unique texture, your lifestyle, and your vision — then we bring it to life with hands that have spent thousands of hours perfecting the craft.</p>
+        <div class="pillars">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <div class="pillar-text">
+              <strong>Skill</strong>
+              <span>Thousands of hours of dedicated practice across every braiding technique.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <div class="pillar-text">
+              <strong>Style</strong>
+              <span>An eye for proportion, symmetry, and what makes each crown uniquely beautiful.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <div class="pillar-text">
+              <strong>Care</strong>
+              <span>Your hair health comes first — always gentle, always protective, always intentional.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">Style Portfolio</h2>
+        <p class="section-sub">Every braid tells a story. Here are a few of ours.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large fade-in" style="--delay: 0">
+          <img
+            src="images/hero-2.jpg"
+            alt="Box braids protective style"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Box Braids</span></div>
+        </div>
+        <div class="gallery-item fade-in" style="--delay: 1">
+          <img
+            src="images/gallery-2.jpg"
+            alt="Knotless braids hairstyle"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Knotless Braids</span></div>
+        </div>
+        <div class="gallery-item fade-in" style="--delay: 2">
+          <img
+            src="images/gallery-3.jpg"
+            alt="Cornrows braided hairstyle"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Cornrows</span></div>
+        </div>
+        <div class="gallery-item fade-in" style="--delay: 3">
+          <img
+            src="images/gallery-4.jpg"
+            alt="Passion twists protective style"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Passion Twists</span></div>
+        </div>
+        <div class="gallery-item gallery-item--tall fade-in" style="--delay: 4">
+          <img
+            src="images/gallery-5.jpg"
+            alt="Faux locs style"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Faux Locs</span></div>
+        </div>
+        <div class="gallery-item fade-in" style="--delay: 5">
+          <img
+            src="images/gallery-6.jpg"
+            alt="Feed-in braids salon style"
+            loading="lazy"
+          />
+          <div class="gallery-overlay"><span>Feed-In Braids</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Client Love</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="overall-rating fade-up delay-1">
+          <span class="overall-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="overall-score">4.9</span>
+          <span class="overall-count">based on 92 reviews</span>
+        </div>
+      </div>
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card fade-up" style="--delay: 0">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "I've been coming to TrioBraids for over a year and I refuse to go anywhere else. My knotless braids last for weeks and my scalp never feels stressed. These ladies are pure artists."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">JW</div>
+            <div class="author-info">
+              <strong>Janelle W.</strong>
+              <span>Knotless Braids Client</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card fade-up" style="--delay: 1">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Brought my daughter for her first braids and I'm so glad I chose TrioBraids. They were so patient and gentle with her, and her cornrows looked absolutely perfect. We'll be back!"
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">TM</div>
+            <div class="author-info">
+              <strong>Tanya M.</strong>
+              <span>Kids Braids Client</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card fade-up" style="--delay: 2">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "My faux locs turned out even better than the reference photo I brought. The attention to detail is unmatched. I got compliments for two months straight. Book them — you won't regret it."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">AS</div>
+            <div class="author-info">
+              <strong>Aaliyah S.</strong>
+              <span>Faux Locs Client</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card fade-up" style="--delay: 3">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Quick, professional, and genuinely talented. I got passion twists done and they were done in record time without sacrificing an ounce of quality. This is what a 5-star salon looks like."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">RC</div>
+            <div class="author-info">
+              <strong>Renee C.</strong>
+              <span>Passion Twists Client</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA STRIP ===================== -->
+  <section class="cta-strip fade-up" aria-label="Book appointment">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Ready to Book Your Appointment?</h2>
+        <p>Open until 9 PM &bull; Walk-ins welcome &bull; Irvington, NJ</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+19292285344" class="btn btn-primary btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.59a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16z"/></svg>
+          Call (929) 228-5344
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info fade-up">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Visit TrioBraids</h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <span>1252 Springfield Ave<br />Irvington, NJ 07111</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.59a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16z"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <span><a href="tel:+19292285344">(929) 228-5344</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Hours</strong>
+              <span>Open Daily &bull; Closes 9 PM</span>
+            </div>
+          </div>
+        </div>
+        <a href="tel:+19292285344" class="btn btn-primary">Call to Book</a>
+      </div>
+      <div class="contact-map fade-in delay-2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2!2d-74.2299137!3d40.7218736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c3aed!2s1252+Springfield+Ave%2C+Irvington%2C+NJ+07111!5e0!3m2!1sen!2sus!4v1"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="TrioBraids location on Google Maps"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo logo--light" aria-label="TrioBraids Home">
+          <span class="logo-trio">Trio</span><span class="logo-braids">Braids</span>
+        </a>
+        <p>Three braiders. One promise. Exceptional protective styles crafted with skill, style, and care — right here in Irvington, NJ.</p>
+        <div class="footer-rating">
+          <span class="footer-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span>4.9 / 5 &bull; 92 Reviews</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Box Braids</a></li>
+          <li><a href="#services">Knotless Braids</a></li>
+          <li><a href="#services">Cornrows</a></li>
+          <li><a href="#services">Passion Twists</a></li>
+          <li><a href="#services">Faux Locs</a></li>
+          <li><a href="#services">Feed-In Braids</a></li>
+          <li><a href="#services">Kids Braids</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address>
+          1252 Springfield Ave<br />
+          Irvington, NJ 07111
+        </address>
+        <a href="tel:+19292285344">(929) 228-5344</a>
+        <p class="footer-hours">Open Daily &bull; Until 9 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2026 TrioBraids. All rights reserved.</span>
+        <span>Irvington, NJ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
